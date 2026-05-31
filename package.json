@@ -1,0 +1,33 @@
+{
+  "name": "photo2video",
+  "version": "1.0.0",
+  "description": "Create an FHD MP4 video from a folder of photos",
+  "type": "module",
+  "bin": {
+    "photo2video": "./dist/cli.js"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "prepublishOnly": "npm run build"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "keywords": ["cli", "ffmpeg", "video", "photos"],
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^13.1.0",
+    "execa": "^9.5.2",
+    "image-size": "^2.0.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.10",
+    "typescript": "^5.8.2",
+    "vitest": "^3.0.9"
+  }
+}
