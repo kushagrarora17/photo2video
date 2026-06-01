@@ -42,11 +42,11 @@ photo2video --path <folder-path> --duration <seconds> --output output.mp4
 
 ### Options
 
-| Option | Required | Default | Description |
-|--------|----------|---------|-------------|
-| `--path` | Yes | — | Folder containing photos |
-| `--duration` | Yes | — | Seconds each photo stays on screen |
-| `--output` | No | `output.mp4` | Output MP4 file path |
+| Option       | Required | Default      | Description                        |
+| ------------ | -------- | ------------ | ---------------------------------- |
+| `--path`     | Yes      | —            | Folder containing photos           |
+| `--duration` | Yes      | —            | Seconds each photo stays on screen |
+| `--output`   | No       | `output.mp4` | Output MP4 file path               |
 
 ### Example
 

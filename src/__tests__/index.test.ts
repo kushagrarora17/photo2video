@@ -37,7 +37,9 @@ const mockedAssertFfmpegAvailable = vi.mocked(assertFfmpegAvailable);
 const mockedCreateFfconcatFile = vi.mocked(createFfconcatFile);
 const mockedGetDimensionsForImages = vi.mocked(getDimensionsForImages);
 const mockedRunFfmpeg = vi.mocked(runFfmpeg);
-const mockedGetTargetSizeFromDimensions = vi.mocked(getTargetSizeFromDimensions);
+const mockedGetTargetSizeFromDimensions = vi.mocked(
+  getTargetSizeFromDimensions,
+);
 const mockedDiscoverPhotos = vi.mocked(discoverPhotos);
 
 describe("validateDuration", () => {

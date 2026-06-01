@@ -83,7 +83,10 @@ describe("runFfmpeg", () => {
   });
 
   it("throws with stderr on failure", async () => {
-    mockedExeca.mockRejectedValue({ stderr: "codec not found", message: "fail" });
+    mockedExeca.mockRejectedValue({
+      stderr: "codec not found",
+      message: "fail",
+    });
 
     await expect(
       runFfmpeg("/tmp/list.ffconcat", "out.mp4", {

@@ -20,7 +20,9 @@ describe("buildFfconcatContent", () => {
     expect(content).toMatch(/file '\/photos\/a\.jpg'\nduration 2\.5/);
     expect(content).toMatch(/file '\/photos\/b\.jpg'\nduration 2\.5/);
     expect(content).toMatch(/file '\/photos\/c\.jpg'\nduration 2\.5/);
-    expect(content).not.toMatch(/file '\/photos\/c\.jpg'\nfile '\/photos\/c\.jpg'/);
+    expect(content).not.toMatch(
+      /file '\/photos\/c\.jpg'\nfile '\/photos\/c\.jpg'/,
+    );
     expect((content.match(/^duration /gm) ?? []).length).toBe(3);
   });
 

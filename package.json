@@ -8,17 +8,25 @@
   },
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
-  "files": ["dist"],
+  "files": [
+    "dist"
+  ],
   "scripts": {
     "build": "tsc -p tsconfig.json",
     "test": "vitest run",
     "test:watch": "vitest",
-    "prepublishOnly": "npm run build"
+    "prepublishOnly": "npm run build",
+    "prepare": "husky"
   },
   "engines": {
     "node": ">=24"
   },
-  "keywords": ["cli", "ffmpeg", "video", "photos"],
+  "keywords": [
+    "cli",
+    "ffmpeg",
+    "video",
+    "photos"
+  ],
   "license": "MIT",
   "dependencies": {
     "commander": "^13.1.0",
@@ -26,8 +34,14 @@
     "image-size": "^2.0.2"
   },
   "devDependencies": {
-    "@types/node": "^22.13.10",
+    "@types/node": "^22.19.19",
+    "husky": "^9.1.7",
+    "lint-staged": "^17.0.7",
+    "prettier": "3.8.3",
     "typescript": "^5.8.2",
     "vitest": "^3.0.9"
+  },
+  "lint-staged": {
+    "**/*": "prettier --write --ignore-unknown"
   }
 }

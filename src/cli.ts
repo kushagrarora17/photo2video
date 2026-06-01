@@ -9,9 +9,7 @@ function renderProgressBar(percentage: number): string {
   const clamped = Math.max(0, Math.min(100, percentage));
   const filled = Math.round((clamped / 100) * BAR_WIDTH);
   const empty = BAR_WIDTH - filled;
-  const percent = Math.floor(clamped)
-    .toString()
-    .padStart(3, " ");
+  const percent = Math.floor(clamped).toString().padStart(3, " ");
 
   return `[${"#".repeat(filled)}${"-".repeat(empty)}] ${percent}%`;
 }
@@ -41,7 +39,9 @@ program
           onProgress: showProgress
             ? (progress) => {
                 progressRendered = true;
-                process.stdout.write(`\r${renderProgressBar(progress.percentage)}`);
+                process.stdout.write(
+                  `\r${renderProgressBar(progress.percentage)}`,
+                );
               }
             : undefined,
         });
